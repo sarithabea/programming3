@@ -1,0 +1,206 @@
+/* Transición suave en todos los elementos */
+* {
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Estilo general del cuerpo */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----- HEADER ----- */
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #ccc;
+}
+
+/* Navegación */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.nav a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ----- MAIN ----- */
+main {
+    flex: 1;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Botones de tema */
+.theme-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Contenido principal */
+.content {
+    text-align: center;
+    padding: 20px;
+}
+
+.demo-image {
+    width: 200px;
+    height: 150px;
+    background-color: #ddd;
+    margin: 20px auto;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Contador */
+.counter {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* ----- FORMULARIO ----- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+
+textarea {
+    resize: none;
+}
+
+#respuesta {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ----- FOOTER ----- */
+footer {
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid #ccc;
+    font-size: 14px;
+}
+
+/* ----- TEMAS ----- */
+
+/* Tema Claro */
+.tema-claro {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.tema-claro main {
+    background-color: white;
+    border: 2px solid #ddd;
+}
+
+.tema-claro button {
+    background-color: #007bff;
+    color: white;
+}
+
+.tema-claro .counter {
+    background-color: #e9ecef;
+    color: #495057;
+}
+
+.tema-claro a {
+    color: #007bff;
+}
+
+/* Tema Oscuro */
+.tema-oscuro {
+    background-color: #1a1a1a;
+    color: #f8f9fa;
+}
+
+.tema-oscuro main {
+    background-color: #2d2d2d;
+    border: 2px solid #444;
+}
+
+.tema-oscuro button {
+    background-color: #6c757d;
+    color: white;
+}
+
+.tema-oscuro .counter {
+    background-color: #495057;
+    color: #f8f9fa;
+}
+
+.tema-oscuro a {
+    color: #00bfff;
+}
+
+/* Tema Azul */
+.tema-color {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.tema-color main {
+    background-color: #bbdefb;
+    border: 2px solid #90caf9;
+}
+
+.tema-color button {
+    background-color: #1976d2;
+    color: white;
+}
+
+.tema-color .counter {
+    background-color: #bbdefb;
+    color: #0d47a1;
+}
+
+.tema-color a {
+    color: #0d47a1;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Contacto</title>
+</head>
+<body class="tema-claro">
+    <header>
+        <h1>Contáctanos</h1>
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="theme-buttons">
+            <button id="temaClaro">🔅 Tema Claro</button>
+            <button id="temaOscuro">🌑 Tema Oscuro</button>
+            <button id="temaColor">🔵 Tema Azul</button>
+        </section>
+
+        <section class="content">
+            <h2>Envíanos tu mensaje</h2>
+
+            <form id="formContact" action = "config/interconexion.php" method = "POST">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="celular">Número de Celular:</label>
+                <input type="tel" id="celular" name="celular" required>
+
+                <label for="mensaje">Mensaje o Solicitud:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+                <button type="submit" name = "btn">Enviar</button>
+                <button type="reset">Resetear</button>
+                
+            </form>
+            <p id="respuesta"></p>
+        </section>
+
+        <section class="counter">
+            <span>Cambio de tema: </span>
+            <span id="contador">0</span>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 Mi Sitio Web | Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
